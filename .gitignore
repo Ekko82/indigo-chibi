@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+/checks/
+/tools/
+/renders/
+/references/
+/Indigo.zip
+.DS_Store
+Thumbs.db

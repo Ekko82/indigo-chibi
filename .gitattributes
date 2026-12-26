@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.blend binary
+*.glb binary
+*.vrm binary
+*.vrma binary
+*.png binary
+*.mp4 binary
+/Indigo.html linguist-generated=true -diff
